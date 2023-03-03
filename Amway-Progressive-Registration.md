@@ -26,6 +26,24 @@ We have followed certain development flow in order to create a reusable package.
 <img width="758" alt="2" src="https://user-images.githubusercontent.com/39990030/222742093-247ca1c9-c9c6-4eb1-a5d6-7b01a0b39c90.png">
 
 
+### We have achieved following Designs for Amway Native registration: 
+
+
+### Development tech-stack and team size: 
+* SwiftUI for UI design.
+* Swift package manager for distributing package.
+* Team of 3 developers [1 iOS lead and 2 iOS developers]
+
+### Mobile Architecture 
+
+
+
+
+
+
+
+
+
 
 
 
