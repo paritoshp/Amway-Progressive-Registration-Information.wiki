@@ -1,6 +1,14 @@
 Welcome to the Amway-Progressive-Registration-Information wiki!
 
 
+# Amway Progressive Registration Package:
+
+### Introduction:
+There are many techniques used by programmers to make their programming life easier and better. Various terms are used to convey the simplicity and compactness of a framework, such as Object-Oriented Programming, etc. Reusable code is the use of similar code in multiple functions. Not by copying and then pasting the same code from one block to another and from there to another and so on. Instead, code reusability defines the methodology you can use to use similar code, without having to re-write it everywhere.
+
+The registration component is developed with the swift package manager. Packages that vend a library product help promote modularity in your code, make it easy to share code with others, and enable other developers to add functionality to their apps. Amway Native registration will be used for the Italy user registration flow. This is an plug and play package 
+
+<img width="656" alt="Screenshot 2021-09-28 at 7 36 10 AM" src="https://user-images.githubusercontent.com/39990030/222739359-491b0944-16ef-4c4a-a055-8fb97e51d547.png">
 
 
 
