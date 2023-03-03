@@ -1,1 +1,0 @@
-Digital Transformation. Engineered. Accelerated
