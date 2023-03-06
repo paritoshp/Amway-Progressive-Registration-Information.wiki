@@ -1,6 +1,3 @@
-Welcome to the Amway-Progressive-Registration-Information wiki!
-
-
 # Amway Progressive Registration Package:
 
 
