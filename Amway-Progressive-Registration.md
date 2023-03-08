@@ -36,6 +36,9 @@ We have followed certain development flow in order to create a reusable package.
 <img width="824" alt="Screenshot 2023-03-08 at 1 36 45 PM" src="https://user-images.githubusercontent.com/39990030/223662121-e08acb56-8ca7-4255-97de-75d6ece408d9.png">
 
 
+### **Technical Details**
+
+
 
 
 
