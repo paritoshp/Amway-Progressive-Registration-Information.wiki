@@ -38,9 +38,21 @@ We have followed certain development flow in order to create a reusable package.
 
 ### **Technical Details**
 
+MVVM architecture with SPM for distribution:
 
+Detailed README.MD file:
 
+Service layer with async-await feature:
 
+Unit testing strategy with Dependency injection mechanism:
+
+Versioning and tag-based releases for each deployment:
+
+Contentstack to support multiple languages:
+
+Theme-Kit-iOS:
+
+Contributor checklist:
 
 
 
