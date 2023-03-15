@@ -29,10 +29,7 @@ Login Screen:
 ![IMG_3771](https://user-images.githubusercontent.com/39990030/225296754-6be4afc0-51be-4985-a0fe-2fc3be7da612.PNG)
 
 Registration Screen:
-![IMG_3775](https://user-images.githubusercontent.com/39990030/225299485-4eab0b32-b7ad-47bf-b9e3-f1fcf533ed46.PNG)
-![IMG_3774](https://user-images.githubusercontent.com/39990030/225299500-cfd07821-eb14-499f-81d9-175d44aad5f7.PNG)
-![IMG_3773](https://user-images.githubusercontent.com/39990030/225299508-38a73608-06e8-4b44-886d-f41c7123039f.PNG)
-![IMG_3772](https://user-images.githubusercontent.com/39990030/225299515-8760bcb8-2567-4c15-a9fa-312bf8f93e09.PNG)
+![IMG_3775](https://user-images.githubusercontent.com/39990030/225299485-4eab0b32-b7ad-47bf-b9e3-f1fcf533ed46.PNG) ![IMG_3774](https://user-images.githubusercontent.com/39990030/225299500-cfd07821-eb14-499f-81d9-175d44aad5f7.PNG) ![IMG_3773](https://user-images.githubusercontent.com/39990030/225299508-38a73608-06e8-4b44-886d-f41c7123039f.PNG) ![IMG_3772](https://user-images.githubusercontent.com/39990030/225299515-8760bcb8-2567-4c15-a9fa-312bf8f93e09.PNG)
 
 Profile Screen:
 ![IMG_3781](https://user-images.githubusercontent.com/39990030/225299710-4b5d073d-039c-4b57-8a37-6a023d602413.PNG)
