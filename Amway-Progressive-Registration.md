@@ -25,6 +25,29 @@ We have followed certain development flow in order to create a reusable package.
 
 ### We have achieved following Designs for Amway Native registration: 
 
+Login Screen:
+![IMG_3771](https://user-images.githubusercontent.com/39990030/225296754-6be4afc0-51be-4985-a0fe-2fc3be7da612.PNG)
+
+Registration Screen:
+![IMG_3775](https://user-images.githubusercontent.com/39990030/225299485-4eab0b32-b7ad-47bf-b9e3-f1fcf533ed46.PNG)
+![IMG_3774](https://user-images.githubusercontent.com/39990030/225299500-cfd07821-eb14-499f-81d9-175d44aad5f7.PNG)
+![IMG_3773](https://user-images.githubusercontent.com/39990030/225299508-38a73608-06e8-4b44-886d-f41c7123039f.PNG)
+![IMG_3772](https://user-images.githubusercontent.com/39990030/225299515-8760bcb8-2567-4c15-a9fa-312bf8f93e09.PNG)
+
+Profile Screen:
+![IMG_3781](https://user-images.githubusercontent.com/39990030/225299710-4b5d073d-039c-4b57-8a37-6a023d602413.PNG)
+![IMG_3780](https://user-images.githubusercontent.com/39990030/225299731-2164e3e8-95f0-4cea-806c-790daff47575.PNG)
+![IMG_3779](https://user-images.githubusercontent.com/39990030/225299734-930e2d22-c4c3-4783-b808-a6743cd97b0f.PNG)
+![IMG_3778](https://user-images.githubusercontent.com/39990030/225299742-3b50050e-9aa7-40cb-909a-966bf282f684.PNG)
+![IMG_3777](https://user-images.githubusercontent.com/39990030/225299754-39fdc1e8-bb82-4706-9bdf-f8d0bc0d8ccf.PNG)
+![IMG_3776](https://user-images.githubusercontent.com/39990030/225299765-d141f1d4-26c0-4d95-8bf2-64c77a07bfe9.PNG)
+
+
+
+
+
+
+
 
 ### Development tech-stack and team size: 
 * SwiftUI for UI design.
